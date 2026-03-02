@@ -1,0 +1,150 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "ts-caldav",
+  "projectDescription": "A lightweight and robust CalDAV client for Node.js applications, written in TypeScript",
+  "theme": "palm",
+  "primaryColor": "#3B82F6",
+  "lightColor": "#60A5FA",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/authentication",
+              "concepts/calendars",
+              "concepts/events",
+              "concepts/todos",
+              "concepts/synchronization"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/timezones",
+              "guides/recurring-events",
+              "guides/alarms",
+              "guides/caching",
+              "guides/sync-workflow"
+            ]
+          },
+          {
+            "group": "Server Compatibility",
+            "pages": [
+              "servers/overview",
+              "servers/google",
+              "servers/icloud",
+              "servers/fastmail"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Client",
+            "pages": [
+              "api/caldav-client",
+              "api/client-options"
+            ]
+          },
+          {
+            "group": "Calendar Operations",
+            "pages": [
+              "api/calendars/get-calendars",
+              "api/calendars/get-ctag"
+            ]
+          },
+          {
+            "group": "Event Operations",
+            "pages": [
+              "api/events/get-events",
+              "api/events/create-event",
+              "api/events/update-event",
+              "api/events/delete-event",
+              "api/events/get-events-by-href",
+              "api/events/sync-changes"
+            ]
+          },
+          {
+            "group": "Todo Operations",
+            "pages": [
+              "api/todos/get-todos",
+              "api/todos/create-todo",
+              "api/todos/update-todo",
+              "api/todos/delete-todo",
+              "api/todos/get-todos-by-href",
+              "api/todos/sync-todo-changes"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/utilities/get-etag",
+              "api/utilities/export-cache"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api/types/calendar",
+              "api/types/event",
+              "api/types/todo",
+              "api/types/recurrence-rule",
+              "api/types/alarm"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "CalDAV server authentication and automatic endpoint discovery",
+    "Full CRUD operations for calendars, events, and todos",
+    "Efficient synchronization using ctag/etag comparison",
+    "Recurring events with RRULE support",
+    "Timezone-aware event handling",
+    "Alarm/reminder support for events and todos",
+    "Client state caching for faster initialization",
+    "Works in Node.js, browser, and React Native environments"
+  ],
+  "publicApiSurface": [
+    "CalDAVClient",
+    "CalDAVClient.create()",
+    "CalDAVClient.createFromCache()",
+    "getCalendars()",
+    "getEvents()",
+    "createEvent()",
+    "updateEvent()",
+    "deleteEvent()",
+    "getTodos()",
+    "createTodo()",
+    "updateTodo()",
+    "deleteTodo()",
+    "syncChanges()",
+    "syncTodoChanges()",
+    "getEventsByHref()",
+    "getTodosByHref()",
+    "getETag()",
+    "getCtag()",
+    "exportCache()",
+    "CalDAVOptions",
+    "Calendar",
+    "Event",
+    "Todo",
+    "Alarm",
+    "RecurrenceRule"
+  ]
+}
